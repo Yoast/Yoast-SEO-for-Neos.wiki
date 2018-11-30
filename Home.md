@@ -1,3 +1,3 @@
 Welcome to the Shel.Neos.YoastSeo wiki!
 
-* Feature comparison to Yoast SEO for Wordpress
+* [Feature parity to the Yoast SEO platform ](https://github.com/Sebobo/Shel.Neos.YoastSeo/wiki/Feature-parity-to-Yoast-SEO-platform)
