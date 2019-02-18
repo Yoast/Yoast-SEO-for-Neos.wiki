@@ -37,7 +37,8 @@ For each page, a user needs to be able to set the following metadata:
 - [x] `<meta name="description">` **provided by Neos.Seo**
     - [x] content: The meta description field in the Yoast Google Snippet editor **provided by Neos.Seo**
     - [x] exclude if empty. **provided by Neos.Seo**
-- [ ] `<meta property="og:locale" />` **targeted for Neos.Seo 2.2**
+- [ ] `<meta property="og:locale" />` **targeted for Neos.Seo 2.2** 
+    - See https://github.com/neos/neos-seo/issues/82
     - [ ] content: Locale of the content. **targeted for Neos.Seo 2.2**
     - [ ] exclude if empty **targeted for Neos.Seo 2.2**
 - [x] `<meta property="og:type" />` **provided by Neos.Seo (configurable by the editor)**
@@ -45,10 +46,12 @@ For each page, a user needs to be able to set the following metadata:
     - [x] if singular content (post, page or equivalent), content: article
     - [ ] if archive or portal, content: object
 - [x] `<meta property="og:title" />` **provided by Neos.Seo**
+    - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Facebook title field. **provided by Neos.Seo**
     - [ ] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
     - [x] if empty, content: Title of the page. **provided by Neos.Seo**
 - [x] `<meta property="og:description" />` **provided by Neos.Seo**
+    - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Facebook description field. **provided by Neos.Seo**
     - [x] if empty, content: Metadescription field in Yoast Snippet editor **provided by Neos.Seo**
     - [ ] if empty, content: Excerpt of the content **not planned yet**
@@ -60,12 +63,14 @@ For each page, a user needs to be able to set the following metadata:
     - [ ] if empty, Main or featured image for the content. **targeted for Neos.Seo 3.0**
     - [ ] if empty, Images present in the content. **targeted for Neos.Seo 3.0**
 - [x] `<meta name="twitter:description" />` **provided by Neos.Seo**
+    - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Twitter description field. **provided by Neos.Seo**
     - [ ] if empty, content: Facebook description field. **targeted for Neos.Seo 3.0**
     - [x] if empty, content: Metadescription field in Yoast Snippet editor **provided by Neos.Seo**
     - [ ] if empty, content: Excerpt of the content **not planned yet**
     - [x] exclude if empty
 - [x] `<meta name="twitter:title" />` **provided by Neos.Seo**
+    - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Twitter title input field. **provided by Neos.Seo**
     - [ ] if empty, content: Facebook title input field. **targeted for Neos.Seo 3.0**
     - [ ] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
@@ -81,8 +86,10 @@ For each page, a user needs to be able to set the following metadata:
 As a site owner, I want to be able to set the following metadata globally:
 
 - [ ] `<meta property="og:site_name" />` **targeted for Neos.Seo 2.2**
+    - See https://github.com/neos/neos-seo/issues/83
     - [ ] content: The sitename
 - [ ] `<meta property="fb:admins" />` **targeted for Neos.Seo 2.2**
+    - See https://github.com/neos/neos-seo/issues/84
     - [ ] content: List of the website's Facebook page admin ids (comma separated).
 - [ ] `<meta property="fb:pages" />` **targeted for Neos.Seo 2.2**
     - [ ] content: Facebook page id.
@@ -93,6 +100,7 @@ As a site owner, I want to be able to set the following metadata globally:
         - [x] summary_large_image (Summary with large image)
         - [x] See Twitter docs on card types
 - [ ] `<meta name="twitter:site" />` **targeted for Neos.Seo 2.2**
+    - See https://github.com/neos/neos-seo/issues/85
     - [ ] content: The Twitter handle of the Twitter profile associated with the site (also used for People and Organization structured metadata).
 
 ### Advanced SEO metadata
