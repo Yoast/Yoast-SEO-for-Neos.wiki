@@ -99,9 +99,8 @@ As a site owner, I want to be able to set the following metadata globally:
         - [x] summary (Summary)
         - [x] summary_large_image (Summary with large image)
         - [x] See Twitter docs on card types
-- [ ] `<meta name="twitter:site" />` **targeted for Neos.Seo 2.2**
-    - See https://github.com/neos/neos-seo/issues/85
-    - [ ] content: The Twitter handle of the Twitter profile associated with the site (also used for People and Organization structured metadata).
+- [x] `<meta name="twitter:site" />`
+    - [x] content: The Twitter handle of the Twitter profile associated with the site (also used for People and Organization structured metadata).
 
 ### Advanced SEO metadata
 
