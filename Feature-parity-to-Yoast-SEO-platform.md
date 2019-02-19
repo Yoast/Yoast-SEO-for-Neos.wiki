@@ -91,8 +91,8 @@ As a site owner, I want to be able to set the following metadata globally:
 - [x] `<meta property="fb:admins" />` **targeted for Neos.Seo 2.2**
     - See https://github.com/neos/neos-seo/issues/84
     - [x] content: List of the website's Facebook page admin ids (comma separated).
-- [ ] `<meta property="fb:pages" />` **targeted for Neos.Seo 2.2**
-    - [ ] content: Facebook page id.
+- [x] `<meta property="fb:pages" />` **targeted for Neos.Seo 2.2**
+    - [x] content: Facebook page id.
 - [x] `<meta name="twitter:card" />` **provided by Neos.Seo for each page**
     - [x] content: The selected twitter card type.
     - [x] Supported types:
