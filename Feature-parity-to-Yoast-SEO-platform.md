@@ -37,10 +37,10 @@ For each page, a user needs to be able to set the following metadata:
 - [x] `<meta name="description">` **provided by Neos.Seo**
     - [x] content: The meta description field in the Yoast Google Snippet editor **provided by Neos.Seo**
     - [x] exclude if empty. **provided by Neos.Seo**
-- [ ] `<meta property="og:locale" />` **targeted for Neos.Seo 2.2** 
+- [x] `<meta property="og:locale" />` **targeted for Neos.Seo 2.2** 
     - See https://github.com/neos/neos-seo/issues/82
-    - [ ] content: Locale of the content. **targeted for Neos.Seo 2.2**
-    - [ ] exclude if empty **targeted for Neos.Seo 2.2**
+    - [x] content: Locale of the content. **targeted for Neos.Seo 2.2**
+    - [x] exclude if empty **targeted for Neos.Seo 2.2**
 - [x] `<meta property="og:type" />` **provided by Neos.Seo (configurable by the editor)**
     - [x] if homepage, content: website
     - [x] if singular content (post, page or equivalent), content: article
@@ -85,12 +85,12 @@ For each page, a user needs to be able to set the following metadata:
 
 As a site owner, I want to be able to set the following metadata globally:
 
-- [ ] `<meta property="og:site_name" />` **targeted for Neos.Seo 2.2**
+- [x] `<meta property="og:site_name" />` **targeted for Neos.Seo 2.2**
     - See https://github.com/neos/neos-seo/issues/83
-    - [ ] content: The sitename
-- [ ] `<meta property="fb:admins" />` **targeted for Neos.Seo 2.2**
+    - [x] content: The sitename
+- [x] `<meta property="fb:admins" />` **targeted for Neos.Seo 2.2**
     - See https://github.com/neos/neos-seo/issues/84
-    - [ ] content: List of the website's Facebook page admin ids (comma separated).
+    - [x] content: List of the website's Facebook page admin ids (comma separated).
 - [ ] `<meta property="fb:pages" />` **targeted for Neos.Seo 2.2**
     - [ ] content: Facebook page id.
 - [x] `<meta name="twitter:card" />` **provided by Neos.Seo for each page**
