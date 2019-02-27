@@ -59,6 +59,7 @@ For each page, a user needs to be able to set the following metadata:
 - [x] `<meta property="og:url" />` **provided by Neos.Seo**
     - [x] content: The canonical url of the page **provided by Neos.Seo**
 - [x] `<meta property="og:image" />` **provided by Neos.Seo**
+    - See https://github.com/neos/neos-seo/issues/97
     - [x] content: The Facebook image field. **provided by Neos.Seo**
     - [ ] if empty, Main or featured image for the content. **targeted for Neos.Seo 3.0**
     - [ ] if empty, Images present in the content. **targeted for Neos.Seo 3.0**
@@ -76,6 +77,7 @@ For each page, a user needs to be able to set the following metadata:
     - [ ] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
     - [ ] if empty, content: Title of the page. **targeted for Neos.Seo 3.0**
 - [x] `<meta name="twitter:image" />` **provided by Neos.Seo**
+    - https://github.com/neos/neos-seo/issues/98
     - [x] content: The Twitter image field. **provided by Neos.Seo**
     - [ ] if empty, content: The Facebook image field. **targeted for Neos.Seo 3.0**
     - [ ] if empty, content: Main or featured image for the content. **targeted for Neos.Seo 3.0**
@@ -121,7 +123,7 @@ Optionally, we might also want to include a few options for setting the robots m
 
 ### Structured metadata
 
-- [ ] In review in Neos.Seo package. See https://github.com/neos/neos-seo/pull/80
+- [x] In review in Neos.Seo package. See https://github.com/neos/neos-seo/pull/80
 
 ### Person or Company Structured metadata (ld+json)
 
