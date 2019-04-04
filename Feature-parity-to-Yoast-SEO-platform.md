@@ -48,7 +48,7 @@ For each page, a user needs to be able to set the following metadata:
 - [x] `<meta property="og:title" />` **provided by Neos.Seo**
     - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Facebook title field. **provided by Neos.Seo**
-    - [ ] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
     - [x] if empty, content: Title of the page. **provided by Neos.Seo**
 - [x] `<meta property="og:description" />` **provided by Neos.Seo**
     - See https://github.com/neos/neos-seo/issues/79
@@ -61,27 +61,27 @@ For each page, a user needs to be able to set the following metadata:
 - [x] `<meta property="og:image" />` **provided by Neos.Seo**
     - See https://github.com/neos/neos-seo/issues/97
     - [x] content: The Facebook image field. **provided by Neos.Seo**
-    - [ ] if empty, Main or featured image for the content. **targeted for Neos.Seo 3.0**
-    - [ ] if empty, Images present in the content. **targeted for Neos.Seo 3.0**
+    - [ ] if empty, Main or featured image for the content. **configurable via Neos.Seo 3.0**
+    - [ ] if empty, Images present in the content. **configurable via Neos.Seo 3.0**
 - [x] `<meta name="twitter:description" />` **provided by Neos.Seo**
     - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Twitter description field. **provided by Neos.Seo**
-    - [ ] if empty, content: Facebook description field. **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: Facebook description field. **targeted for Neos.Seo 3.0**
     - [x] if empty, content: Metadescription field in Yoast Snippet editor **provided by Neos.Seo**
     - [ ] if empty, content: Excerpt of the content **not planned yet**
     - [x] exclude if empty
 - [x] `<meta name="twitter:title" />` **provided by Neos.Seo**
     - See https://github.com/neos/neos-seo/issues/79
     - [x] content: Twitter title input field. **provided by Neos.Seo**
-    - [ ] if empty, content: Facebook title input field. **targeted for Neos.Seo 3.0**
-    - [ ] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
-    - [ ] if empty, content: Title of the page. **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: Facebook title input field. **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: SEO title field in Yoast Snippet editor **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: Title of the page. **targeted for Neos.Seo 3.0**
 - [x] `<meta name="twitter:image" />` **provided by Neos.Seo**
     - https://github.com/neos/neos-seo/issues/98
     - [x] content: The Twitter image field. **provided by Neos.Seo**
-    - [ ] if empty, content: The Facebook image field. **targeted for Neos.Seo 3.0**
-    - [ ] if empty, content: Main or featured image for the content. **targeted for Neos.Seo 3.0**
-    - [ ] if empty, content: Images present in the content. **targeted for Neos.Seo 3.0**
+    - [x] if empty, content: The Facebook image field. **targeted for Neos.Seo 3.0**
+    - [ ] if empty, content: Main or featured image for the content. **configurable via Neos.Seo 3.0**
+    - [ ] if empty, content: Images present in the content. **configurable via Neos.Seo 3.0**
 
 ### Globally set metadata
 
